@@ -5936,6 +5936,10 @@ footer.site-footer .copyright-bar a:hover {
   animation-delay: 0.55s;
 }
 
+.hero-block .hero-disclaimer-wrap .hero-disclaimer-p:nth-child(3)[data-animate="fade-up"] {
+  animation-delay: 0.65s;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-block [data-animate="fade-up"] {
     animation: none !important;

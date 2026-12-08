@@ -620,12 +620,15 @@ function generateHeroHTML({ category, cat_slug, service, tagline, isOverview = f
           <a href="index.html">Home</a><span class="sep">/</span><a href="${cat_slug}.html">${category}</a><span class="sep">/</span><span class="current">${service}</span>
         </nav>`;
 
+  const disclaimerP3 = `All persons depicted in a photo or video are actors or models and not contractors listed on this site.`;
+
   const disclaimerHTML = isOverview ? '' : `
         <hr class="hero-divider" data-animate="fade-up" />
 
         <div class="hero-disclaimer-wrap">
           ${medicareComment}<p class="hero-disclaimer-p" data-animate="fade-up">${disclaimerP1}</p>
           <p class="hero-disclaimer-p" data-animate="fade-up">${disclaimerP2}</p>
+          <p class="hero-disclaimer-p" data-animate="fade-up">${disclaimerP3}</p>
         </div>`;
 
   return `  <!-- 1. Inner Hero (Dark Navy, Hero Block) -->
