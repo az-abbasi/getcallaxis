@@ -512,7 +512,7 @@ const BRAND_NAME = "GetCallAxis";
 const EMAIL = "contact@getcallaxis.com";
 
 // DUMMY NUMBER, REPLACE WITH CLIENT'S REAL NUMBER
-const PHONE_DISPLAY = "+1 (215) 472-1722";
+const PHONE_DISPLAY = "(215) 472-1722";
 const PHONE_TEL = "+12154721722";
 
 // DUMMY ADDRESS, REPLACE WITH CLIENT'S REAL ADDRESS
@@ -640,7 +640,6 @@ function generateHeroHTML({ category, cat_slug, service, tagline, isOverview = f
 
         <div class="hero-buttons" data-animate="fade-up">
           <a href="tel:${PHONE_TEL}" class="btn btn-accent btn-lg">Call Now: ${PHONE_DISPLAY}</a>
-          <a href="#quoteForm" class="btn btn-ghost btn-lg" id="hero-quote-btn">Get my free quote &rarr;</a>
         </div>${disclaimerHTML}
       </div>
     </div>
@@ -792,6 +791,7 @@ function generateSubpageHTML(data) {
 
           <a href="about.html" class="nav-link">About</a>
           <a href="contact.html" class="nav-link">Contact</a>
+          <a href="tel:${PHONE_TEL}" class="btn btn-teal mobile-nav-phone">Call Now: ${PHONE_DISPLAY}</a>
         </nav>
       </div>
 
@@ -805,8 +805,6 @@ function generateSubpageHTML(data) {
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span class="phone-number">${PHONE_DISPLAY}</span>
         </a>
-
-        <a href="#quoteForm" class="btn btn-teal nav-quote-btn">Get a Free Quote</a>
 
         <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
           <span class="bar"></span>
@@ -1071,6 +1069,7 @@ function generateHomeServicesOverviewHTML() {
 
           <a href="about.html" class="nav-link">About</a>
           <a href="contact.html" class="nav-link">Contact</a>
+          <a href="tel:${PHONE_TEL}" class="btn btn-teal mobile-nav-phone">Call Now: ${PHONE_DISPLAY}</a>
         </nav>
       </div>
 
@@ -1084,8 +1083,6 @@ function generateHomeServicesOverviewHTML() {
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span class="phone-number">${PHONE_DISPLAY}</span>
         </a>
-
-        <a href="#quoteForm" class="btn btn-teal nav-quote-btn">Get a Free Quote</a>
 
         <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
           <span class="bar"></span>
@@ -1426,6 +1423,7 @@ function generateInsuranceOverviewHTML() {
 
           <a href="about.html" class="nav-link">About</a>
           <a href="contact.html" class="nav-link">Contact</a>
+          <a href="tel:${PHONE_TEL}" class="btn btn-teal mobile-nav-phone">Call Now: ${PHONE_DISPLAY}</a>
         </nav>
       </div>
 
@@ -1439,8 +1437,6 @@ function generateInsuranceOverviewHTML() {
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span class="phone-number">${PHONE_DISPLAY}</span>
         </a>
-
-        <a href="#quoteForm" class="btn btn-teal nav-quote-btn">Get a Free Quote</a>
 
         <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
           <span class="bar"></span>

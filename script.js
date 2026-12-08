@@ -8,7 +8,7 @@ const BRAND_NAME = "GetCallAxis";
 const EMAIL = "contact@getcallaxis.com";
 
 // DUMMY NUMBER, REPLACE WITH CLIENT'S REAL NUMBER
-const PHONE_DISPLAY = "+1 (215) 472-1722";
+const PHONE_DISPLAY = "(215) 472-1722";
 const PHONE_TEL = "+12154721722";
 
 // DUMMY ADDRESS, REPLACE WITH CLIENT'S REAL ADDRESS
@@ -1035,21 +1035,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Hero "Get my free quote →" smooth scroll & zip focus helper
-  document.querySelectorAll('a[href="#quote-form-section"], a[href="#service-quote-card"]').forEach(link => {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const targetSec = document.getElementById('quote-form-section') || document.getElementById('service-quote-card');
-      if (targetSec) {
-        targetSec.scrollIntoView({ behavior: 'smooth' });
-        const zipField = targetSec.querySelector('#sub_zip') || targetSec.querySelector('input[name="zip"]');
-        if (zipField) {
-          setTimeout(() => zipField.focus(), 500);
-        }
-      }
-    });
-  });
-
   // ================= 12. Stats Bar Count-Up Animation =================
   const statsSections = document.querySelectorAll('.stats-bar-sec');
   const statValElems = document.querySelectorAll('.stat-val');
@@ -1245,21 +1230,6 @@ document.addEventListener('DOMContentLoaded', () => {
       if (successPhone) successPhone.textContent = phoneVal || 'you';
 
       showStep('success');
-    });
-  });
-
-  // Hero "Get my free quote →" link scroll & focus
-  document.querySelectorAll('a[href="#quoteForm"]').forEach(link => {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const formElem = document.getElementById('quoteForm');
-      if (formElem) {
-        formElem.scrollIntoView({ behavior: 'smooth' });
-        const firstInput = formElem.querySelector('input[name="zip"]') || formElem.querySelector('select[name="service"]');
-        if (firstInput) {
-          setTimeout(() => firstInput.focus(), 500);
-        }
-      }
     });
   });
 

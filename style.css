@@ -889,10 +889,16 @@ button {
   padding: 6px;
 }
 
-.mobile-toggle .bar {
+.mobile-toggle .bar,
+.mobile-toggle span {
   width: 24px;
   height: 2px;
   background-color: var(--text-heading);
+}
+
+.mobile-nav-phone,
+.btn.mobile-nav-phone {
+  display: none;
 }
 
 /* ================= Buttons ================= */
@@ -993,7 +999,7 @@ button {
   position: relative;
   z-index: 2;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr;
   gap: 3.5rem;
   align-items: center;
 }
@@ -1002,6 +1008,7 @@ button {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  max-width: 780px;
 }
 
 .trust-pill {
@@ -2734,6 +2741,8 @@ select.form-select option {
     top: 65px;
     left: 0;
     width: 100%;
+    max-height: calc(100vh - 65px);
+    overflow-y: auto !important;
     background: var(--bg-surface);
     flex-direction: column;
     align-items: flex-start;
@@ -2755,6 +2764,16 @@ select.form-select option {
 
   .nav-actions .phone-link {
     display: none;
+  }
+
+  .mobile-nav-phone,
+  .btn.mobile-nav-phone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    margin-top: 0.25rem;
   }
 
   .dropdown-menu,
