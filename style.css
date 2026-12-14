@@ -2139,6 +2139,12 @@ select.form-select option {
   margin-bottom: 1.25rem;
 }
 
+.content-left p.service-intro-desc {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
 .benefit-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;

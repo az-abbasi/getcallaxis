@@ -38,14 +38,8 @@ const subpagesData = [
     tagline: "Repairs, replacements & storm damage — handled by verified local pros.",
     meta_desc: "Connect with licensed local roofers for repairs, full replacements, or storm damage claims. Free quotes, zero obligation.",
     main_title: "How it works for roofing",
-    para1: "Connect with licensed local roofers for repairs, full replacements, or storm damage claims, and get quotes without the hassle of cold calls.",
-    para2: "Every provider we connect you with is licensed and verified for your state. There's no obligation to move forward, and the service costs you nothing.",
-    benefits: [
-      "Asphalt, metal & tile roofing options",
-      "Storm & insurance-claim specialists",
-      "Free on-site inspections",
-      "Licensed & insured local crews"
-    ],
+    description: "Storm damage, a leaking roof, or worn-out shingles? Whether you need a quick repair or a full replacement, a local roofing pro is ready to talk. Tap Call Now for your estimate.",
+    benefits: [],
     related_heading: "Other home services you might need",
     related: [
       { title: "Bathroom Remodel", url: "bathroom-remodel.html" },
@@ -63,14 +57,8 @@ const subpagesData = [
     tagline: "From quick walk-in shower refreshes to complete master bath gut renovations.",
     meta_desc: "Transform your bathroom with custom tile, walk-in showers, and modern vanities. Compare quotes from verified local contractors.",
     main_title: "How it works for bathroom remodeling",
-    para1: "Connect with specialized bathroom remodeling contractors who design and build high-quality master baths, guest baths, and tub-to-shower conversions.",
-    para2: "Whether you need a quick 1-day acrylic tub liner update or a complete luxury custom overhaul, get matched with top-rated local craftsmen.",
-    benefits: [
-      "Tub-to-shower conversions & acrylic liners",
-      "Custom tile, vanities & plumbing fixtures",
-      "1-Day & full-scale remodel options",
-      "Licensed, bonded & insured remodelers"
-    ],
+    description: "Tired of an outdated tub, cracked tile, or a cramped bathroom? Whether it's a walk-in shower, a tub-to-shower conversion, or a full remodel, a local pro is ready to talk. Tap Call Now for your estimate.",
+    benefits: [],
     related_heading: "Other home services you might need",
     related: [
       { title: "Kitchen Remodel", url: "kitchen-remodel.html" },
@@ -653,8 +641,27 @@ function generateHeroHTML({ category, cat_slug, service, tagline, isOverview = f
 function generateSubpageHTML(data) {
   const {
     filename, service, service_full, category, cat_slug, tagline, meta_desc,
-    main_title, para1, para2, benefits, related_heading, related
+    main_title, description, para1, para2, benefits, related_heading, related
   } = data;
+
+  const introHTML = description
+    ? `<p class="service-intro-desc" data-animate="fade-up">${description}</p>`
+    : `<p data-animate="fade-up">${para1}</p>
+        <p data-animate="fade-up">${para2}</p>`;
+
+  const benefitsHTML = (benefits && benefits.length > 0)
+    ? `
+
+        <div class="benefit-grid">
+          ${benefits.map(b => `
+          <div class="benefit-card" data-animate="fade-up">
+            <div class="benefit-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p>${b}</p>
+          </div>`).join('')}
+        </div>`
+    : '';
 
   const heroHTML = generateHeroHTML({
     category,
@@ -827,18 +834,7 @@ function generateSubpageHTML(data) {
       <!-- Left Column: How it works & 2x2 Benefit Grid -->
       <div class="content-left">
         <h2 class="reveal-heading" data-animate="fade-up">${main_title}</h2>
-        <p data-animate="fade-up">${para1}</p>
-        <p data-animate="fade-up">${para2}</p>
-
-        <div class="benefit-grid">
-          ${benefits.map(b => `
-          <div class="benefit-card" data-animate="fade-up">
-            <div class="benefit-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <p>${b}</p>
-          </div>`).join('')}
-        </div>
+        ${introHTML}${benefitsHTML}
       </div>
 
       <!-- Right Column: Working 3-Step Quote Form -->
